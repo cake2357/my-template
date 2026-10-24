@@ -1,5 +1,6 @@
-def main():
-    print("Hello from my-template!")
+def main() -> None:
+    """プロジェクト固有の処理を呼び出す実行入口。"""
+    print("環境の準備ができました。main.py にプロジェクトの処理を記述してください。")
 
 
 if __name__ == "__main__":
