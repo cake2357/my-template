@@ -99,5 +99,14 @@ Python の基準版を変更する場合は、`.python-version`、`requires-pyth
 push、Pull Request、手動実行で、ロックファイルからの環境構築、Ruff の検査・整形確認、
 mypy の型検査を実行します。
 
-pytest は dev 依存に含めています。最初の機能追加に合わせて `tests/` にテストを作成し、
-`uv run --locked pytest` を CI に追加してください。
+pytest でテストも実行します。
+
+```sh
+uv run --locked pytest -q
+```
+
+## Codex CLI による PR レビュー
+
+`scripts/codex_pr_review_loop.py` でレビュー、修正、検証、再レビューを繰り返せます。
+PR コメントと検証済み修正の commit・push にも対応しています。実行条件、停止条件、
+設定方法は [実行手順](docs/codex-pr-review.md) を参照してください。
